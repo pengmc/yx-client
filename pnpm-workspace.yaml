@@ -1,0 +1,9 @@
+allowBuilds:
+  chromedriver: set this to true or false
+  core-js: set this to true or false
+  ejs: set this to true or false
+  es5-ext: set this to true or false
+  fsevents: set this to true or false
+  phantomjs-prebuilt: set this to true or false
+  sinon: set this to true or false
+  uglifyjs-webpack-plugin: set this to true or false
